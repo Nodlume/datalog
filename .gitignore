@@ -1,0 +1,15 @@
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+*.tgz
+npm-debug.log*
+.npmrc
+.env
+.env.*
+.claude/
+.agents/
+.firecrawl/
+CLAUDE.md
+AGENTS.md
+SKILL.md

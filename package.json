@@ -1,0 +1,63 @@
+{
+  "name": "@quokkaquery/datalog",
+  "version": "0.1.0",
+  "description": "Datalog engine with semi-naive evaluation, stratified negation, aggregates and incremental maintenance when facts change",
+  "keywords": [
+    "datalog",
+    "logic-programming",
+    "rules",
+    "semi-naive",
+    "incremental",
+    "incremental-view-maintenance",
+    "dred",
+    "stratified-negation",
+    "aggregates",
+    "deductive-database",
+    "typescript"
+  ],
+  "homepage": "https://quokkaquery.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Nodlume/datalog.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Nodlume/datalog/issues"
+  },
+  "author": {
+    "name": "QuokkaQuery",
+    "url": "https://quokkaquery.com"
+  },
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.js",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "API.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  }
+}
