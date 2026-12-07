@@ -1,6 +1,6 @@
 {
   "name": "@quokkaquery/datalog",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Datalog engine with semi-naive evaluation, stratified negation, aggregates and incremental maintenance when facts change",
   "keywords": [
     "datalog",
